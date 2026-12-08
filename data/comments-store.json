@@ -1,0 +1,38 @@
+{
+  "adminCredential": null,
+  "comments": [
+    {
+      "id": "540c5713-1106-4c6a-83f4-acf27d5806d4",
+      "name": "Talha Khan",
+      "message": "Short !",
+      "emoji": "🔥",
+      "avatarCategory": "male-developer",
+      "avatarId": "male-2",
+      "enabled": true,
+      "createdAt": "2026-12-07T16:22:22.668Z",
+      "updatedAt": "2026-12-07T16:22:22.668Z"
+    },
+    {
+      "id": "812a760d-9150-4b75-a145-fde97c105741",
+      "name": "Samiksha",
+      "message": "Nice",
+      "emoji": "✨",
+      "avatarCategory": "female-developer",
+      "avatarId": "female-2",
+      "enabled": true,
+      "createdAt": "2026-12-07T16:19:47.965Z",
+      "updatedAt": "2026-12-07T16:21:37.633Z"
+    },
+    {
+      "id": "1ba8b3ab-f292-48e5-865a-cc015b328af2",
+      "name": "UNKNOWN",
+      "message": "Nicee",
+      "emoji": "🔥",
+      "avatarCategory": "male-developer",
+      "avatarId": "male-2",
+      "enabled": true,
+      "createdAt": "2026-12-07T16:12:59.531Z",
+      "updatedAt": "2026-12-07T16:13:06.196Z"
+    }
+  ]
+}

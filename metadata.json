@@ -1,0 +1,8 @@
+{
+  "name": "PORTFOLIO NIGHT",
+  "description": "A responsive, professional portfolio website showcasing technical projects, skills, and personal experience in a clean, modern interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
