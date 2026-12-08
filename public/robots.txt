@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /secretehai
+Disallow: /api/
+
+Sitemap: https://portfolio-bhavik01.netlify.app/sitemap.xml
